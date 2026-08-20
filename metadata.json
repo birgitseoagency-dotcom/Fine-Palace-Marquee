@@ -1,0 +1,6 @@
+{
+  "name": "Fine Palace Marquee",
+  "description": "The premier event venue in Faisalabad, offering an elegant setting for your special occasions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
